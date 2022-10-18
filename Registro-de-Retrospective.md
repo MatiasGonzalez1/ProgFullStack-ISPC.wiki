@@ -7,7 +7,7 @@
 5. Empezar a hacer: Optimizar el tiempo de las reuniones del equipo con un planeamiento de los temas a tratar.
 
 
-## SPRINT 0
+## SPRINT 1
 
 1. Seguir haciendo: Comunicación constante a traves de multiples plataformas para solventar la necesidad de reuniones a traves de videoconferencias, esta es una cualidad que como grupo queremos seguir manteniendo.
 2. Menos de: No pedir ayuda a la hora de resolver un conflicto ya que dificulta el flujo de trabajo grupal.
