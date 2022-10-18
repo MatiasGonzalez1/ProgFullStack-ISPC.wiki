@@ -1,2 +1,1 @@
-Welcome to the ProgFullStack-ISPC wiki!
-
+En este Proyecto participaremos en el desarrollo de una aplicación web / red social, bajo el nombre de “App del Viajero”.
