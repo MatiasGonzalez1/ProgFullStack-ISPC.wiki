@@ -1,0 +1,1 @@
+[Aqui se podrá ingresar al video explicativo de la app del viajero](https://www.youtube.com/watch?v=3tjWfI8rHis&feature=youtu.be&ab_channel=MatiasGonzalez)
