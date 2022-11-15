@@ -34,3 +34,24 @@ los participantes.
 * Baja de participantes
 * Se termina el der
 * Se termina la navegación desde el front
+
+22/10
+* Se busca host para el sitio
+* Comienzo del sitio web en wordpress
+
+28/10
+* Se exponen los diferentes tipos de host
+* Creacion de portafolios personales
+* Refactorización de código (html y estilos)
+
+08/11
+* Optimización del sitio (se elinan archivos no deseados - boostrap)
+* Muestra del sitio de wordpress institucional
+* Se trabaja el backend
+
+14/11
+* Se ultiman detalles del sitio web de wordpres
+* Se hostea front
+* Se hostea sitio wordpress
+* Se genera video de recorrido virtual
+* Se corrige Wiki
